@@ -1,0 +1,3 @@
+// This file is used by manager.js for ring buffer logs and is written to by the 9Router process.
+// It is primarily for internal use to capture 9Router's stdout/stderr.
+// Do not manually edit this file.
